@@ -1,16 +1,30 @@
-## Hi there 👋
+<p align="center"><img src="avatar-laptop-small.gif" width="220" alt="Hasan working on a laptop" /></p>
 
-<!--
-**mhdhasanshaar/mhdhasanshaar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mohammad Hasan Al-Shaar
 
-Here are some ideas to get you started:
+**Art Director & Video Department Supervisor at [Simah Agency](https://simahagency.com)** · Damascus, Syria
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer & Automation Engineering student at Damascus University. I lead design and video work at Simah — visual identities, motion graphics, montage and AI-powered media — and I build small tools that make creative work faster.
+
+### What I work on
+
+- **Brand & design** — visual identities, social media design, packaging
+- **Video & motion** — montage, motion graphics, podcasts, reels
+- **AI media** — AI video prompting and integrating AI into production workflows
+- **Creative tooling** — automation and small utilities for design/video teams
+
+### Tools
+
+Photoshop · Illustrator · Premiere Pro · After Effects · DaVinci Resolve · InDesign
+
+Python · React · TypeScript · Vite · Tailwind CSS
+
+### Currently
+
+- Leading the design and video departments at Simah (Agency · Studio · Training Center)
+- Building internal workflow tools for creative teams
+- Exploring AI video generation and prompt engineering
+
+---
+
+*Designing brands, directing videos, and teaching AI to help.*
